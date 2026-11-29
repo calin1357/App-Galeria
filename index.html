@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad – Galería</title>
+<style>
+  :root {
+    --violeta: #5b3cf5;
+    --rosa: #ff6fa8;
+    --texto: #1f1b2e;
+    --suave: #5c5670;
+    --fondo: #f7f5fc;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--texto);
+    background: var(--fondo);
+    line-height: 1.65;
+  }
+  header {
+    background: linear-gradient(135deg, #1a1033, var(--violeta) 60%, var(--rosa));
+    color: #fff;
+    padding: 56px 24px 72px;
+    text-align: center;
+  }
+  header .logo {
+    width: 72px; height: 72px; margin: 0 auto 16px;
+    border-radius: 20px; background: rgba(255,255,255,.15);
+    display: grid; place-items: center;
+  }
+  header h1 { margin: 0 0 6px; font-size: 2rem; }
+  header p { margin: 0; opacity: .85; }
+  main {
+    max-width: 820px;
+    margin: -40px auto 40px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 36px;
+    box-shadow: 0 10px 40px rgba(40, 20, 90, .12);
+  }
+  h2 {
+    font-size: 1.2rem;
+    color: var(--violeta);
+    margin: 32px 0 8px;
+  }
+  h2:first-of-type { margin-top: 0; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .resumen {
+    background: #efeafe;
+    border-left: 4px solid var(--violeta);
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin-bottom: 28px;
+  }
+  .meta { color: var(--suave); font-size: .92rem; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: .95rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6e1f2; vertical-align: top; }
+  th { background: #f4f1fb; }
+  footer {
+    text-align: center;
+    color: var(--suave);
+    font-size: .9rem;
+    padding: 0 24px 40px;
+  }
+  footer strong { color: var(--violeta); }
+  @media (max-width: 600px) {
+    main { padding: 28px 20px; margin: -32px 12px 32px; }
+    header h1 { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo" aria-hidden="true">
+    <svg width="44" height="44" viewBox="0 0 108 108">
+      <g transform="rotate(-16 54 58)"><rect x="32" y="40" width="44" height="36" rx="5" fill="#ffffff55"/></g>
+      <g transform="rotate(9 54 58)"><rect x="32" y="40" width="44" height="36" rx="5" fill="#ffffff99"/></g>
+      <rect x="32" y="40" width="44" height="36" rx="5" fill="#fff"/>
+      <path d="M36,72 L47,57 L55,66 L61,60 L72,72 Z" fill="#6c4df6"/>
+      <circle cx="65" cy="50" r="4" fill="#ffb547"/>
+    </svg>
+  </div>
+  <h1>Política de privacidad</h1>
+  <p>Aplicación <strong>Galería</strong> para Android</p>
+</header>
+
+<main>
+  <p class="meta">Última actualización: 28 de noviembre de 2026</p>
+
+  <div class="resumen">
+    <strong>En pocas palabras:</strong> Galería funciona completamente en tu teléfono.
+    No recopila, no envía y no vende ningún dato personal. No tiene anuncios, no usa
+    servicios de análisis y no necesita conexión a internet.
+  </div>
+
+  <h2>1. Quiénes somos</h2>
+  <p>
+    Galería (paquete <code>com.silicon.galeria</code>) es una aplicación desarrollada por
+    <strong>Silicon Informática</strong>. Esta política explica cómo la aplicación trata la
+    información de tu dispositivo.
+  </p>
+
+  <h2>2. Información que usa la aplicación</h2>
+  <p>Para mostrarte tus fotos y videos, Galería lee directamente en tu teléfono:</p>
+  <ul>
+    <li>Tus fotos y videos, y los álbumes (carpetas) donde están guardados.</li>
+    <li>Datos básicos de cada archivo: nombre, fecha, tamaño, resolución, duración y si está marcado como favorito.</li>
+  </ul>
+  <p>
+    Esta información <strong>nunca sale de tu dispositivo</strong>. La aplicación no tiene
+    permiso de acceso a internet, por lo que no puede enviar datos a ningún servidor.
+  </p>
+
+  <h2>3. Permisos que solicita</h2>
+  <table>
+    <tr><th>Permiso</th><th>Para qué se usa</th></tr>
+    <tr><td>Fotos y videos (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>)</td><td>Mostrar tus fotos, videos y álbumes dentro de la app.</td></tr>
+    <tr><td>Acceso a fotos seleccionadas (<code>READ_MEDIA_VISUAL_USER_SELECTED</code>)</td><td>Si lo prefieres, puedes darle acceso solo a algunas fotos en lugar de a todas.</td></tr>
+  </table>
+  <p>Puedes retirar estos permisos cuando quieras desde los ajustes de Android.</p>
+
+  <h2>4. Datos que se guardan en tu teléfono</h2>
+  <p>La aplicación guarda únicamente en tu dispositivo:</p>
+  <ul>
+    <li>Tus preferencias: tema, estilos 3D, transiciones, orden de carpetas, música elegida para presentaciones, etc.</li>
+    <li>La lista de álbumes que decidiste ocultar o excluir.</li>
+    <li>La última foto o álbum que viste, para que puedas continuar donde lo dejaste.</li>
+    <li>Tu PIN de álbumes privados, que se guarda <strong>cifrado</strong> (como un código irreversible), nunca en texto legible.</li>
+  </ul>
+  <p>
+    Estos datos se borran si desinstalas la aplicación o si eliminas sus datos desde los
+    ajustes de Android.
+  </p>
+
+  <h2>5. Acciones que tú decides</h2>
+  <p>
+    Cuando eliges <em>Compartir</em>, <em>Editar</em> o <em>Establecer como</em>, la foto o el video
+    se entrega a la aplicación que tú selecciones. A partir de ese momento se aplica la
+    política de privacidad de esa otra aplicación. Al <em>Eliminar</em> o marcar como
+    <em>Favorito</em>, Android te pide confirmación antes de hacer el cambio.
+  </p>
+
+  <h2>6. Lo que Galería NO hace</h2>
+  <ul>
+    <li>No recopila ni comparte datos personales con terceros.</li>
+    <li>No muestra publicidad.</li>
+    <li>No usa herramientas de análisis ni rastreo.</li>
+    <li>No crea cuentas de usuario ni pide registro.</li>
+    <li>No sube tus fotos ni videos a ningún servidor o nube.</li>
+  </ul>
+
+  <h2>7. Menores de edad</h2>
+  <p>
+    Galería no recopila información de ninguna persona, incluidos los menores de edad.
+  </p>
+
+  <h2>8. Cambios en esta política</h2>
+  <p>
+    Si en el futuro la aplicación cambia la forma en que trata la información, esta página
+    se actualizará y se indicará la nueva fecha al inicio.
+  </p>
+
+  <h2>9. Contacto</h2>
+</main>
+
+<footer>
+  © 2026 Galería · Creado por <strong>Silicon Informática</strong>
+</footer>
+
+</body>
+</html>
